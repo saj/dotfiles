@@ -1,9 +1,6 @@
 divert(-1)
-dnl  This configuration must remain backwards compatible with tmux 1.6.  (I
-dnl  still have EL6 machines with tmux installed from EPEL.)
-
-dnl  This divert(-1)...divert[]dnl m4 pattern is used to suppress spurious, but
-dnl  syntactically harmless, blank lines in our output.
+dnl  maintain compat with tmux 3.7c
+dnl  (or whatever is currently in freebsd quarterly)
 
 changequote(`[', `]')
 
@@ -45,6 +42,7 @@ define([feat_style_options],
 
 divert[]dnl
 set  -g  default-terminal "screen-256color"
+set  -g  mouse off
 
 set  -gs escape-time 0
 set  -g  history-limit 10000
